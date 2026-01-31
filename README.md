@@ -1,2 +1,0 @@
-# Scriptluaa
-Script lua 
